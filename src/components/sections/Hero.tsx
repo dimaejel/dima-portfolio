@@ -65,8 +65,6 @@ export function Hero() {
   const avatarUrl = useMediaUrl(profile?.avatar_url);
 
 
-  const orbitChips = ["React", "Java", "Node.js", "MySQL"];
-
   return (
     <section id="home" className="relative min-h-screen flex items-center pt-24 pb-16 overflow-hidden">
       <div className="pointer-events-none absolute inset-0 -z-10">
@@ -135,22 +133,6 @@ export function Hero() {
             )}
           </div>
 
-          <div className="pointer-events-none absolute inset-0 hidden sm:block">
-            {orbitChips.map((chip, i) => (
-              <div
-                key={chip}
-                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2"
-                style={{
-                  // @ts-expect-error CSS custom property
-                  "--orbit-r": "190px",
-                  animation: `orbit ${22 + i * 2}s linear infinite`,
-                  animationDelay: `${-i * 5}s`,
-                }}
-              >
-                <span className="inline-flex items-center rounded-full border border-border bg-surface/90 backdrop-blur px-3 py-1 text-xs font-mono text-foreground shadow-lg">{chip}</span>
-              </div>
-            ))}
-          </div>
         </motion.div>
       </div>
 

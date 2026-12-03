@@ -16,3 +16,4 @@
 - Portfolio media uses one private bucket with separate anonymous referenced-file and authenticated admin SELECT policies; anonymous policies must never call auth-only role helpers.
 - Persist normalized storage paths, resolve fresh signed URLs for display, and confirm record writes before upload success; keep replaced files private rather than deleting possibly shared content.
 - Shared media upload controls save existing-record references immediately and stage new-record uploads until the item is saved; this preserves the editor while preventing false success.
+- The public CV opens in an in-site pdf.js viewer at /cv, loaded client-side from a fresh signed URL; native iframe PDF viewers fail on mobile browsers.

@@ -1,3 +1,7 @@
+# CV viewer and WhatsApp
+- [x] "View CV" opens an in-site viewer with page navigation, zoom, download and open-in-new-tab.
+- [x] Add "Phone / WhatsApp" contact item: +961 79 317 242 linking to https://wa.me/96179317242.
+
 # Portfolio media persistence
 - [x] Reproduce missing public media on the deployed website and identify the permission failure.
 - [x] Separate visitor access from admin permission checks; retain private unused uploads.
